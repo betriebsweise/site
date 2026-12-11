@@ -5,12 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Автоперевізник UA | Програма для перевізників фур і вантажівок</title>
 <meta name="description" content="Скільки насправді заробляє кожна ваша машина. Рейси, водії, документи й прибуток по кожній фурі в одній програмі. Безкоштовний пілот для перших трьох перевізників.">
-<meta property="og:title" content="Автоперевізник UA">
-<meta property="og:description" content="Скільки насправді заробляє кожна ваша машина. Програма для перевізників фур і вантажівок.">
+<meta property="og:title" content="Автоперевізник UA | Програма для перевізників фур і вантажівок">
+<meta property="og:description" content="Скільки насправді заробляє кожна ваша машина. Рейси, водії, документи й прибуток по кожній фурі в одній програмі. Безкоштовний пілот для перших трьох перевізників.">
 <meta property="og:image" content="https://avtopereviznyk.com.ua/img/og.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="img/icon.png">
-
 <style>
 @font-face{font-family:'Inter Display';src:url(fonts/InterDisplay-Regular.woff2) format('woff2');font-weight:400}
 @font-face{font-family:'Inter Display';src:url(fonts/InterDisplay-Medium.woff2) format('woff2');font-weight:500}
@@ -71,11 +70,52 @@ nav .btn{padding:10px 18px;font-size:15px}
 nav .btn.y{background:#3a2447;color:var(--y);border-radius:14px}
 @media(max-width:700px){.hero{min-height:auto;align-items:flex-end;padding-top:44vh;background:#0f0c12}.bgv{height:58vh;object-position:50% 80%}.hero .tag,.hero .ghost{display:none}.lt small{display:block}.hc{padding-block:0 40px}.hc{text-align:left}.hero .lead{margin-left:0}.cta{justify-content:flex-start}.ov{background:linear-gradient(180deg,rgba(10,8,12,.2) 0%,rgba(10,8,12,.35) 35%,rgba(10,8,12,.88) 70%)}}
 .tg.dm{font-size:13.5px;padding:6px 13px}nav.vA .wrap{max-width:none;padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}@media(max-width:700px){nav.vA .wrap{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(10px,env(safe-area-inset-right,0px))}}nav.vA .tg.dm{align-self:flex-start;margin-top:8px}@media(max-width:700px){nav.vA .tg.dm{margin-top:9px}}@media(max-width:700px){.tg.dm{font-size:12px;width:auto;height:auto;padding:5px 10px;display:inline-block;background:rgba(255,255,255,.12)}nav.vA .lt small{font-size:10px}}@media(max-width:440px){nav.vA .logo{min-width:0;flex:1}nav.vA .lt small{white-space:normal;max-width:200px;line-height:1.3}}.eb2{margin:26px 0 0;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.92);font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.6)}@media(max-width:700px){.eb2{display:none}}</style>
-</head>
+<style>nav.vA ul a.act{color:var(--y)}.hero.sub{min-height:min(52vh,460px)}.hero.sub h1{font-size:clamp(36px,4.6vw,68px)}@media(max-width:700px){.hero.sub{padding-top:150px;min-height:auto}}.nx{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.nx a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:11px 18px;font-weight:600;color:var(--ink);text-decoration:none}.nx a:hover{border-color:var(--y)}</style></head>
 <body>
 <style>nav.vA{position:absolute;left:0;right:0;top:0;background:transparent;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;color:#fff}nav.vA ul{color:rgba(255,255,255,.85)}nav.vA .lt small{color:rgba(255,255,255,.7)}.ua{color:var(--y)}.tg{color:#fff;text-decoration:none;font-size:15px;font-weight:600;border:1px solid rgba(255,255,255,.55);padding:8px 16px;border-radius:999px;white-space:nowrap}.tg:hover{background:rgba(255,255,255,.12)}.tg svg{width:16px;height:16px;vertical-align:-3px;margin-right:6px;fill:currentColor}@media(max-width:700px){.tg{font-size:0;padding:0;width:40px;height:40px;display:grid;place-items:center;flex:none;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4)}.tg svg{width:19px;height:19px;margin:0 2px 0 0;vertical-align:0}}</style>
-<nav class="vA"><div class="wrap"><a class="logo" href="#"><span class="lt">Автоперевізник <b class="ua">UA</b><small>Програма для перевізників фур і вантажівок</small></span></a>
-<ul><li><a href="#road">Як це працює</a></li><li><a href="#roles">Можливості</a></li><li><a href="#price">Ціна</a></li><li><a href="#safe">Безпека</a></li></ul><a class="tg dm" href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener">Замовити демо</a></div></nav>
+<style>
+.bgr{display:none;flex:none;width:44px;height:44px;margin:4px 0 0 8px;border:1px solid rgba(255,255,255,.55);border-radius:12px;background:rgba(255,255,255,.1);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;align-self:flex-start;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0}
+.bgr span{display:block;width:20px;height:2px;border-radius:2px;background:#fff;transition:transform .3s,opacity .3s}
+@media(max-width:860px){.bgr{display:inline-flex;order:-1;margin:4px 12px 0 0}}
+.mnu{position:fixed;inset:0;z-index:100;background:#0f0c12;color:#fff;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 18px) max(20px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 28px) max(20px,env(safe-area-inset-left,0px));opacity:0;pointer-events:none;transition:opacity .3s}
+.mnu.open{opacity:1;pointer-events:auto}
+.mnu .mt{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:17px}.mnu .mt b{color:var(--y)}
+.mnu .mx{width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.mnu ul{list-style:none;padding:0;margin:36px 0 0}
+.mnu li a{display:block;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;font-size:26px;font-weight:700;letter-spacing:-.02em}
+.mnu li a.act{color:var(--y)}
+.mnu .md{margin-top:auto;display:block;text-align:center;background:var(--y);color:#14101a;border-radius:16px;padding:16px;font-weight:700;text-decoration:none;font-size:17px}
+body.nolock{overflow:hidden}
+</style><style>nav.vA .logo{border:1px solid rgba(255,255,255,.55);border-radius:12px;background:rgba(255,255,255,.1);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:6px 12px;align-self:flex-start;margin-top:7px;text-decoration:none}@media(max-width:440px){nav.vA .logo{flex:0 1 auto;padding:5px 10px}nav.vA .lt{white-space:nowrap;font-size:15px}nav.vA .lt small{white-space:normal;max-width:170px}}@media(max-width:380px){nav.vA .wrap{gap:8px}nav.vA .lt{font-size:13.5px}nav.vA .lt small{font-size:9.5px;max-width:140px}.bgr{width:40px;height:40px;margin-right:6px!important}.tg.dm{font-size:11px!important;padding:5px 8px!important}}</style><style id="mnu2">
+.mnu{background:radial-gradient(120% 60% at 100% 0%,rgba(107,73,97,.45),transparent 60%),radial-gradient(90% 50% at 0% 100%,rgba(242,194,48,.10),transparent 60%),#0d0a10!important}
+.mnu .mt{padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.08)}
+.mnu .mt span{font-size:16px;letter-spacing:-.01em}
+.mnu .mx{border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.04);font-size:18px}
+.mnu ul{margin-top:28px;counter-reset:mi}
+.mnu li{counter-increment:mi;opacity:0;transform:translateY(14px);transition:opacity .5s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1)}
+.mnu.open li{opacity:1;transform:none}
+.mnu.open li:nth-child(1){transition-delay:.05s}.mnu.open li:nth-child(2){transition-delay:.1s}.mnu.open li:nth-child(3){transition-delay:.15s}.mnu.open li:nth-child(4){transition-delay:.2s}.mnu.open li:nth-child(5){transition-delay:.25s}
+.mnu li a{display:grid!important;grid-template-columns:38px 1fr auto;align-items:baseline;padding:18px 0!important;border-bottom:1px solid rgba(255,255,255,.08)!important;font-size:30px!important;font-weight:600!important;letter-spacing:-.03em!important}
+.mnu li a::before{content:counter(mi,decimal-leading-zero);font-size:12px;font-weight:600;letter-spacing:.08em;color:rgba(255,255,255,.4)}
+.mnu li a::after{content:"→";font-size:20px;color:rgba(255,255,255,.35);transition:transform .25s,color .25s}
+.mnu li a:hover::after,.mnu li a.act::after{color:var(--y);transform:translateX(4px)}
+.mnu li a.act{color:var(--y)!important}
+.mnu .mf{margin-top:auto;display:grid;gap:14px;opacity:0;transform:translateY(14px);transition:opacity .5s .3s,transform .5s .3s}
+.mnu.open .mf{opacity:1;transform:none}
+.mnu .mf small{color:rgba(255,255,255,.55);font-size:13.5px;text-align:center}
+.mnu .md{margin-top:0!important;border-radius:14px!important;box-shadow:0 18px 40px -16px rgba(242,194,48,.55)}
+.mnu .tgl{display:flex;justify-content:center;gap:8px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px}
+@media(max-width:700px){nav.vA .wrap{padding-left:max(10px,env(safe-area-inset-left,0px))!important}.bgr{margin-left:0!important}}
+</style><style id="eb3">@media(max-width:700px){.hero .eb2{display:block!important;font-size:11.5px;letter-spacing:.16em;margin-top:22px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18)}}</style><style id="hdr">
+nav.vA{position:sticky!important;top:0;z-index:60;background:rgba(13,10,16,.88)!important;backdrop-filter:blur(14px) saturate(1.2)!important;-webkit-backdrop-filter:blur(14px) saturate(1.2)!important;border-bottom:1px solid rgba(255,255,255,.08)!important}
+nav.vA .wrap{height:64px!important;align-items:center!important}
+nav.vA .logo,nav.vA .tg.dm,.bgr{align-self:center!important;margin-top:0!important}
+nav.vA .logo{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.22)!important}nav.vA .logo,nav.vA .tg.dm,nav.vA .bgr{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}nav.vA .bgr,nav.vA .tg.dm{background:rgba(255,255,255,.06)!important}
+@media(max-width:700px){nav.vA .wrap{height:58px!important;padding-right:max(10px,env(safe-area-inset-right,0px))!important}.bgr{width:40px;height:40px}}
+.hero.sub .hc{padding-block:clamp(70px,10vh,110px) clamp(40px,6vh,64px)!important}
+@media(max-width:700px){.hero.sub .hc{padding-block:80px 36px!important}}
+</style><nav class="vA"><div class="wrap"><a class="logo" href="index.html"><span class="lt">Автоперевізник <b class="ua">UA</b></span></a>
+<ul><li><a href="index.html#road">Як це працює</a></li><li><a href="mozhlyvosti.html">Можливості</a></li><li><a href="index.html#price">Ціна</a></li><li><a href="pytannia.html">Питання</a></li></ul><a class="tg dm" href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener">Замовити демо</a><button class="bgr" type="button" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span><span></span></button></div></nav>
 
 <section class="hero">
   <video class="bgv" autoplay muted loop playsinline poster="img/truck_wide.jpg" aria-hidden="true">
@@ -87,25 +127,108 @@ nav .btn.y{background:#3a2447;color:var(--y);border-radius:14px}
     
     <h1>Скільки насправді заробляє<br><span class="hl">кожна ваша машина?</span></h1>
     <p class="lead">Фрахт мінус пальне, ремонти, дороги й простій по кожній фурі й кожному рейсу. Плюс контроль заправок, документів і оплат клієнтів на одному екрані.</p>
-    <p class="cta"><a class="btn y" href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener">Показати на моїх машинах →</a><a class="ghost" href="#road">Як це працює</a></p>
+    <p class="cta"><a class="btn y" href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener">Показати на моїх машинах →</a><a class="ghost" id="hwatch" href="#reels">▶ Дивитись ролик</a></p>
     <p class="free">✓ Безкоштовно для перших трьох перевізників, далі від 1 990 ₴/міс</p>
-    <p class="eb2">Програма для перевізників фур і вантажівок</p>
+    <p class="eb2">Керування автопарком для перевізників</p>
   </div>
 </section>
 
 <style>
 .road{background:var(--soft);border-block:1px solid var(--line);position:relative;overflow:hidden;padding-top:clamp(28px,4vw,56px)}
+.rsnd{display:inline-flex;align-items:center;gap:8px;margin-top:14px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 15px 'Inter Display',sans-serif;border-radius:999px;padding:9px 18px 9px 14px;cursor:pointer;min-height:44px;box-shadow:0 10px 24px -16px rgba(20,16,26,.4);transition:background .25s,border-color .25s}
+.road .rsnd svg{position:static;inset:auto;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.rsnd svg path:first-child{fill:currentColor}
+.rsnd:hover{border-color:var(--y)}.rsnd.on{background:var(--y);border-color:var(--y)}
 .road .sv{position:relative;height:min(64vh,580px)}
 .road svg{position:absolute;inset:0;width:100%;height:100%}
 .stops{position:absolute;left:0;right:0;bottom:clamp(16px,3vh,30px)}
 .stops .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .st{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;opacity:.45;transition:.4s;font-size:14px;color:var(--mute)}
 .st b{display:block;color:var(--ink);font-size:17px}
+.pzb{position:absolute;right:max(20px,5%);top:20%;display:flex;flex-direction:column;align-items:flex-end;gap:10px;pointer-events:none;z-index:2}
+.pzb span{font-weight:700;font-size:16px;border-radius:999px;padding:10px 18px;background:#fff;border:1px solid var(--line);box-shadow:0 16px 34px -18px rgba(20,16,26,.45);opacity:0;transform:translateY(12px);transition:opacity .45s,transform .45s}
+.pzb span:last-child{background:var(--y);border-color:var(--y)}.pzb span.on{opacity:1;transform:none}
+@media(max-width:700px){.pzb{top:16%;right:16px}.pzb span{font-size:14px;padding:8px 14px}}
 .st.on{opacity:1;box-shadow:0 20px 40px rgba(20,16,26,.1);border-color:var(--y)}
 @media(max-width:700px){.stops .wrap{grid-template-columns:1fr}.st:not(.on){display:none}.road .sv{height:62vh}}
 </style>
+<style>
+.reels{background:#fff;padding-block:clamp(56px,7vw,104px)}
+.rg3{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(40px,6vw,88px);align-items:center;max-width:1040px}
+.rg3 h2{margin-bottom:clamp(24px,3vw,36px)}
+.rls{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.rls li{border-bottom:1px solid var(--line)}
+.ri{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:start;padding:20px 0;cursor:pointer}
+.ri:focus-visible{outline:2px solid var(--y);outline-offset:4px;border-radius:6px}
+.rcn{font-size:13px;font-weight:600;color:var(--mute);padding-top:5px;transition:color .3s}
+.rct b{display:block;font-size:20px;letter-spacing:-.01em;color:var(--mute);transition:color .3s}
+.rct>span{display:block;color:var(--mute);font-size:15px;margin-top:2px}
+.rcd{font-size:14px;color:var(--mute);padding-top:5px}
+.rcb{display:block;height:2px;background:var(--line);border-radius:2px;margin-top:14px;overflow:hidden;opacity:0;transition:opacity .3s}
+.rcb i{display:block;height:100%;width:0;background:var(--y)}
+.ri.act .rcn{color:#d9a400}.ri.act .rct b{color:var(--ink)}.ri.act .rct>span{color:#3d3442}.ri.act .rcb{opacity:1}
+.ri:hover .rct b{color:var(--ink)}
+.rv2{position:relative;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#14101a;box-shadow:0 40px 80px -35px rgba(20,16,26,.6);cursor:pointer}
+.rv2 video{width:100%;height:100%;object-fit:cover;display:block}
+.snd{position:absolute;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,16,26,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;cursor:pointer;transition:background .25s,transform .25s}
+.snd:hover{transform:scale(1.06)}
+.snd svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.snd svg path:first-child{fill:#fff}
+.snd .w{display:none}.rv2.on .snd .w{display:block}.rv2.on .snd .x{display:none}.rv2.on .snd{background:var(--y)}.rv2.on .snd svg{stroke:#14101a}.rv2.on .snd svg path:first-child{fill:#14101a}
+.rhint{color:var(--mute);font-size:14.5px;margin:18px 0 0}
+@media(max-width:860px){.rg3{grid-template-columns:1fr;gap:0}.rtx{display:contents}.rtx .ek{order:1}.rtx h2{order:2}.rvw{order:3;width:min(100%,320px);margin:0 auto 22px}.rls{order:4}.rhint{order:5}.ri{padding:14px 0}}
+</style>
+<section class="reels" id="reels"><div class="wrap"><div class="rg3">
+  <div class="rtx rvl"><span class="ek">Ролики</span><h2>Подивіться, як це працює <span class="m">за хвилину</span></h2>
+  <ul class="rls"><li><button class="ri act" type="button" data-k="vlasnyk"><span class="rcn">01</span><span class="rct"><b>Власник</b><span>Прибуток по кожній машині</span><i class="rcb"><i></i></i></span><span class="rcd">0:40</span></button></li><li><button class="ri" type="button" data-k="vodiy"><span class="rcn">02</span><span class="rct"><b>Водій</b><span>Рейс в одному посиланні</span><i class="rcb"><i></i></i></span><span class="rcd">0:41</span></button></li><li><button class="ri" type="button" data-k="logist"><span class="rcn">03</span><span class="rct"><b>Логіст</b><span>Весь автопарк на одному екрані</span><i class="rcb"><i></i></i></span><span class="rcd">0:52</span></button></li></ul><p class="rhint">Натисніть на ролик, щоб увімкнути звук.</p></div>
+  <div class="rvw rvl" style="--d:120ms"><div class="rv2"><video src="img/reels/vlasnyk.mp4" poster="img/reels/vlasnyk.jpg" muted playsinline preload="metadata"></video><button class="snd" type="button" aria-label="Увімкнути звук"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="x" d="M16 9l5 6M21 9l-5 6"/></svg></button></div></div>
+</div></div></section>
+<style>
+.wx{padding-block:clamp(56px,7vw,104px);background:#fff}.wx.soft{background:var(--soft)}
+.wk{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:#6b4961;margin-bottom:18px}
+.wl{color:var(--mute);font-size:clamp(16px,1.4vw,18px);line-height:1.55;max-width:560px;margin:18px 0 0}
+.wh{max-width:760px}
+.wp4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(32px,4vw,56px)}
+@media(max-width:1000px){.wp4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.wp4{grid-template-columns:1fr}}
+.wc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 24px;display:flex;flex-direction:column}
+.wc .wi{width:44px;height:44px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:22px}
+.wc h3{margin:18px 0 8px;font-size:20px;letter-spacing:-.01em}
+.wc p{margin:0;color:var(--mute);font-size:15.5px;line-height:1.55}
+.wc .wfx{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);margin-top:20px}
+.wfx b{display:block;color:var(--g);font-size:14px;margin-bottom:4px}.wfx span{font-size:15px;color:var(--ink);line-height:1.5}
+.wg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:center}
+@media(max-width:900px){.wg{grid-template-columns:1fr}}
+.wchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.wchips span{border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14px;background:#fff}.wchips b{color:#c2410c;margin-left:4px}
+.wfuel{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 30px 70px -40px rgba(20,16,26,.45);overflow:hidden}
+.wfuel .wt{padding:18px 22px;border-bottom:1px solid var(--line);font-weight:700;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wfuel .wt small{color:var(--mute);font-weight:500}
+.wkp{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.wkp div{padding:16px 22px}.wkp div+div{border-left:1px solid var(--line)}.wkp b{display:block;font-size:30px;letter-spacing:-.03em;line-height:1}.wkp span{color:var(--mute);font-size:14px}
+.wtb{overflow-x:auto}.wtb table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+.wtb th{text-align:left;font-weight:600;color:var(--mute);padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px}
+.wtb td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.wtb td.n{text-align:right;font-variant-numeric:tabular-nums}
+.wtb .bad{color:#c2410c}.wtg{display:inline-block;border-radius:999px;padding:3px 9px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.wtg.r{background:#fde8e1;color:#b3361b}.wtg.y{background:#fff4cc;color:#7a5a00}
+@media(max-width:620px){.wtb td:nth-child(1),.wtb td:nth-child(2){white-space:nowrap}.wtb td:nth-child(3){min-width:150px}}
+.wmore{padding:12px 22px;color:var(--mute);font-size:14px}
+.wi2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(32px,4vw,56px)}
+@media(max-width:800px){.wi2{grid-template-columns:1fr}}
+.wbig{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px}
+.wbig h3{margin:0 0 6px;font-size:22px;display:flex;gap:10px;align-items:center}.wbig .soon{display:inline-block;background:#fff4cc;color:#7a5a00;border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;margin:6px 0 16px}
+.wbig ul,.wpk ul{list-style:none;padding:0;margin:0}.wbig li{padding:9px 0;border-top:1px solid var(--line);font-size:15.5px}.wbig li::before,.wpk li::before{content:"✓";color:var(--g);font-weight:700;margin-right:10px}
+.wi4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+@media(max-width:1000px){.wi4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.wi4{grid-template-columns:1fr}}
+.wsm{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px}.wsm b{display:block;font-size:17px;margin-bottom:6px}.wsm span{color:var(--mute);font-size:15px;line-height:1.5}
+.wnote{margin-top:22px;color:var(--mute);font-size:15px}.wnote a{color:var(--ink)}
+.wpk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(32px,4vw,56px)}
+@media(max-width:900px){.wpk3{grid-template-columns:1fr}}
+.wpk{border:1px solid var(--line);border-radius:24px;padding:28px;background:#fff}
+.wpk .wn{font-size:13px;font-weight:600;color:#d9a400}.wpk h3{margin:6px 0 16px;font-size:22px}
+.wpk li{display:flex;padding:12px 0;border-top:1px solid var(--line)}.wpk li div b{display:block;font-size:16px}.wpk li div span{color:var(--mute);font-size:14.5px;line-height:1.45}
+.wcta{margin-top:28px}
+</style>
+
 <section class="road" id="road">
-  <div class="wrap"><span class="tag">Один рейс</span><h2>Від завантаження <span class="m">до рахунку</span></h2></div>
+  <div class="wrap"><span class="tag">Один рейс</span><h2>Від завантаження <span class="m">до рахунку</span></h2><button class="rsnd" id="rsnd" type="button" aria-label="Послухати озвучку"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg><span>Послухати</span></button></div>
   <div class="sv">
   <svg id="rsvg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid meet" aria-label="Кран ставить контейнер на фуру у Львові, фура їде через Краковець до Познані">
     <defs><filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>
@@ -153,8 +276,9 @@ nav .btn.y{background:#3a2447;color:var(--y);border-radius:14px}
 <polygon points="1198.3,789.0 1201.1,790.6 1201.1,623.4 1198.3,621.8" fill="#77707f" /><polygon points="1204.0,789.0 1201.1,790.6 1201.1,623.4 1204.0,621.8" fill="#6a6372" /><polygon points="1201.1,620.1 1204.0,621.8 1201.1,623.4 1198.3,621.8" fill="#8d8696" />
 <polygon points="1201.1,620.1 1231.6,637.7 1231.6,650.9 1201.1,633.3" fill="#ffffff" />
 <polygon points="1201.1,633.3 1231.6,650.9 1231.6,664.1 1201.1,646.5" fill="#dc143c" />
-<g><line x1="511.4" y1="404.5" x2="511.4" y2="294.5" stroke="#15101a" stroke-width="3"/><rect x="505.4" y="260.5" width="75" height="34" rx="17" fill="#f2c230"/><text x="520.4" y="282.5" font-size="15" font-weight="700" fill="#15101a">Львів</text></g><g transform="translate(-95.3,-55)"><line x1="930.6" y1="646.5" x2="930.6" y2="536.5" stroke="#15101a" stroke-width="3"/><rect x="924.6" y="502.5" width="190" height="34" rx="17" fill="#fff"/><text x="939.6" y="524.5" font-size="15" font-weight="700" fill="#15101a">Краковець · кордон</text></g><g><line x1="1578.4" y1="1020.5" x2="1578.4" y2="910.5" stroke="#15101a" stroke-width="3"/><rect x="1572.4" y="876.5" width="90" height="34" rx="17" fill="#f2c230"/><text x="1587.4" y="898.5" font-size="15" font-weight="700" fill="#15101a">Познань</text></g>
+<g><line x1="511.4" y1="404.5" x2="511.4" y2="294.5" stroke="#15101a" stroke-width="3"/><rect x="505.4" y="260.5" width="75" height="34" rx="17" fill="#f2c230"/><text x="520.4" y="282.5" font-size="15" font-weight="700" fill="#15101a">Львів</text></g><g transform="translate(-95.3,-55)"><line x1="930.6" y1="646.5" x2="930.6" y2="536.5" stroke="#15101a" stroke-width="3"/><rect x="924.6" y="502.5" width="190" height="34" rx="17" fill="#fff"/><text x="939.6" y="524.5" font-size="15" font-weight="700" fill="#15101a">Краковець · кордон</text></g><g transform="translate(70,40)"><line x1="1578.4" y1="1020.5" x2="1578.4" y2="910.5" stroke="#15101a" stroke-width="3"/><rect x="1572.4" y="876.5" width="90" height="34" rx="17" fill="#f2c230"/><text x="1587.4" y="898.5" font-size="15" font-weight="700" fill="#15101a">Познань</text></g>
 <line id="barr" stroke="#e5484d" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 10"/><line id="barr2" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-dasharray="10 14" stroke-dashoffset="-14"/>
+<g id="wh"></g>
 <g id="cshadow"><ellipse id="cshE" rx="120" ry="34" fill="rgba(0,0,0,.18)" filter="url(#blur)"/></g>
     <g id="tr"><polygon points="538.1,514.5 884.9,714.7 818.2,753.2 471.4,553.0" fill="rgba(0,0,0,.35)" filter="url(#blur)"/>
 <polygon points="492.4,524.4 751.5,674.0 751.5,668.5 492.4,518.9" fill="#2a2730" /><polygon points="799.1,646.5 751.5,674.0 751.5,668.5 799.1,641.0" fill="#33303a" /><polygon points="540.0,491.4 799.1,641.0 751.5,668.5 492.4,518.9" fill="#3a3640" />
@@ -201,8 +325,10 @@ nav .btn.y{background:#3a2447;color:var(--y);border-radius:14px}
 <polygon points="833.4,707.0 917.2,755.4 917.2,744.4 833.4,696.0" fill="#6b4961" /><polygon points="1138.3,627.8 917.2,755.4 917.2,744.4 1138.3,616.8" fill="#7d5873" /><polygon points="1054.4,568.4 1138.3,616.8 917.2,744.4 833.4,696.0" fill="#f4f2f7" />
 <text x="853.6" y="714.0" font-size="15" font-weight="800" fill="#f2c230" transform="rotate(-30 853.6 714.0)">КОРДОН</text>
 <g id="crane"><line id="mast" stroke="#2a2730" stroke-width="12" stroke-linecap="round"/><line id="boom" stroke="#f2c230" stroke-width="10" stroke-linecap="round"/><line id="cable" stroke="#2a2730" stroke-width="2"/><rect id="spr" width="70" height="8" rx="3" fill="#2a2730"/></g>
+<g id="crane2"><line id="mast2" stroke="#2a2730" stroke-width="12" stroke-linecap="round"/><line id="boom2" stroke="#f2c230" stroke-width="10" stroke-linecap="round"/><line id="cable2" stroke="#2a2730" stroke-width="2"/><rect id="spr2" width="70" height="8" rx="3" fill="#2a2730"/></g>
     </g>
   </svg>
+  <div class="pzb"><span id="bdg1">📄 Фото CMR в офісі</span><span id="bdg2">✓ Рейс готовий до рахунку</span></div>
   <div class="stops"><div class="wrap">
     <div class="st" data-i="0"><b>Львів · завантаження</b>Рейс у водія одним посиланням у Telegram. Прибув, завантажився одним натиском.</div>
     <div class="st" data-i="1"><b>Краковець · кордон</b>Зелена карта, єЧерга, RMPD і строки документів перевірені до виїзду.</div>
@@ -237,16 +363,7 @@ nav .btn.y{background:#3a2447;color:var(--y);border-radius:14px}
 .scr2 img.on{opacity:1}
 
 </style>
-<section class="dark"><div class="wrap g">
-  <div><span class="tag" style="color:var(--y)">Дашборди CEO</span><h2>Весь бізнес <span style="color:#8f849b">за два кліки</span></h2>
-    <ol class="clicks"><li><b>Клік 1 · Дашборди</b>З будь-якого екрана програми відкриваєте меню.</li><li><b>Клік 2 · CEO сьогодні або CEO місяць</b>Сьогодні видно, хто вам винен і які машини стоять. За місяць прибуток, маржа і рейтинг машин.</li></ol></div>
-  <div class="tw">
-    <div class="tabs2" role="tablist"><button class="t2 on" data-k="0" role="tab">CEO: сьогодні<i class="ring2"></i></button><button class="t2" data-k="1" role="tab">CEO: місяць<i class="ring2"></i></button></div>
-    <div class="frame"><div class="bar"><span></span><span></span><span></span></div><div class="scr2">
-      <img src="img/ceo-today.webp" alt="Дашборд CEO сьогодні" class="on"><img src="img/ceo-month.webp" alt="Дашборд CEO за місяць">
-    </div></div>
-  </div></div>
-</div></section>
+
 
 <style>
 .roles{padding-block:clamp(40px,5vw,72px)}
@@ -261,6 +378,12 @@ nav .btn.y{background:#3a2447;color:var(--y);border-radius:14px}
 .rinfo ul{list-style:none;padding:0;margin:0;color:var(--mute)}
 .rinfo li{padding:9px 0;border-top:1px solid var(--line)}
 .rinfo li::before{content:"✓ ";color:var(--g)}
+.c2k{display:flex;gap:12px;align-items:flex-start;background:var(--soft);border-radius:16px;padding:12px 14px;margin:0 0 12px;font-size:14.5px;line-height:1.45;color:var(--ink)}
+.c2n{flex:none;background:var(--y);border-radius:999px;padding:3px 10px;font-weight:700;font-size:13px}
+.cs{display:inline-flex;gap:4px;background:var(--soft);border-radius:999px;padding:4px;margin:0 0 14px}
+.cs button{border:0;background:transparent;font:600 13.5px 'Inter Display',sans-serif;border-radius:999px;padding:8px 14px;cursor:pointer;color:var(--mute);min-height:36px}
+.cs button.on{background:#3a2447;color:var(--y)}
+
 .rdev{position:relative;padding-right:9%;padding-bottom:4%;min-width:0}
 .rl2 .sc{background:#1d1a22;border-radius:16px;padding:9px 9px 13px;box-shadow:0 40px 80px rgba(20,16,26,.22)}
 .rl2 .wn{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:#fff}
@@ -270,6 +393,7 @@ nav .btn.y{background:#3a2447;color:var(--y);border-radius:14px}
 .rph{position:absolute;right:0;bottom:0;width:27%;border-radius:26px;padding:6px;background:linear-gradient(145deg,#4a4752,#1b1a1f 40%,#3a3840);box-shadow:0 30px 60px rgba(20,16,26,.35)}
 .rph .in{position:relative;border-radius:21px;overflow:hidden;aspect-ratio:9/19.2;background:#fff}
 </style>
+
 <section class="roles" id="roles"><div class="wrap">
 <span class="tag">Кожному свій екран</span><h2>Весь ваш бізнес <span class="m">у телефоні й на комп'ютері</span></h2>
 <p class="lead">Програма відкривається в браузері, без встановлення. Кожен у команді бачить свій екран в офісі, вдома чи в дорозі.</p>
@@ -278,7 +402,7 @@ nav .btn.y{background:#3a2447;color:var(--y);border-radius:14px}
   <div class="rinfo" id="rinfo"></div>
   <div class="rdev">
     <div class="rl2"><div class="sc"><div class="wn">
-      <img class="sw lpi on" src="img/ceo-today.webp" alt="CEO сьогодні на комп'ютері"><img class="sw lpi" src="img/logist.webp" alt="Логіст сьогодні на комп'ютері"><img class="sw lpi" src="img/trips.webp" alt="Рейс у програмі"><img class="sw lpi" src="img/acc.webp" alt="Бухгалтер сьогодні на комп'ютері">
+      <img class="sw lpi on" src="img/ceo-today.webp" alt="CEO сьогодні на комп'ютері"><img class="sw lpi" src="img/logist.webp" alt="Логіст сьогодні на комп'ютері"><img class="sw lpi" src="img/trips.webp" alt="Рейс у програмі"><img class="sw lpi" src="img/acc.webp" alt="Бухгалтер сьогодні на комп'ютері"><img class="sw lpi" src="img/ceo-month.webp" alt="CEO місяць на комп'ютері">
     </div></div><div class="bs"></div></div>
     <div class="rph"><div class="in">
       <img class="sw phi on" src="img/m-ceo.webp" alt="CEO в телефоні"><img class="sw phi" src="img/m-logist.webp" alt="Логіст у телефоні"><img class="sw phi" src="img/drv-load.webp" alt="Сторінка водія в телефоні"><img class="sw phi" src="img/m-ceo.webp" alt="">
@@ -286,6 +410,28 @@ nav .btn.y{background:#3a2447;color:var(--y);border-radius:14px}
   </div>
 </div>
 </div></section>
+<section class="wx soft" id="money"><div class="wrap">
+<div class="mhd rvl"><span class="wk">Де губляться гроші</span><h2>4 місця, де автопарк втрачає гроші, <span class="m">і як ми їх закриваємо</span></h2></div>
+<div class="mtab"><div class="mth"><span>Де ви втрачаєте</span><span>Як закриваємо</span></div><div class="mrow rvl" style="--d:0ms"><div class="mpb"><span class="mn">01</span><div><h3>Пальне «зникає»</h3><p>45 л на 100 км при нормі 33. Дві заправки за дві години. У виписці цього не видно.</p></div></div><div class="msl"><span class="mck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b>Як закриваємо</b><p>Система сама знаходить підозрілі заправки у виписці. Логіст лише оцінює.</p></div></div></div><div class="mrow rvl" style="--d:80ms"><div class="mpb"><span class="mn">02</span><div><h3>Ремонти без кінця</h3><p>Одна машина щомісяця в сервісі і давно працює в мінус. Але ніхто це не рахував.</p></div></div><div class="msl"><span class="mck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b>Як закриваємо</b><p>Кожен ремонт записаний на машину. Видно, яка в мінусі.</p></div></div></div><div class="mrow rvl" style="--d:160ms"><div class="mpb"><span class="mn">03</span><div><h3>Штрафи в дорозі</h3><p>Прострочений тахограф, зелена карта чи немає RMPD. Машина стоїть, а штраф платите ви.</p></div></div><div class="msl"><span class="mck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b>Як закриваємо</b><p>Попередження заздалегідь. Рейс із простроченим документом не виїде.</p></div></div></div><div class="mrow rvl" style="--d:240ms"><div class="mpb"><span class="mn">04</span><div><h3>Прибуток запізно</h3><p>Яка машина заробляє, а яка в мінус, ви дізнаєтесь через місяць від бухгалтера.</p></div></div><div class="msl"><span class="mck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b>Як закриваємо</b><p>Прибуток кожної машини будь-якого дня, а не через місяць.</p></div></div></div></div>
+</div></section>
+<style>
+.mtab{margin-top:clamp(32px,4vw,56px);border-top:1px solid var(--ink)}
+.mth{display:grid;grid-template-columns:1fr 1fr;padding:14px 0;border-bottom:1px solid var(--line);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--mute)}
+.mth span+span{padding-left:clamp(20px,3vw,40px)}
+.mrow{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.mpb{display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px;padding:clamp(22px,2.6vw,34px) clamp(16px,2vw,32px) clamp(22px,2.6vw,34px) 0}
+.mn{font-size:13px;font-weight:600;color:var(--mute);padding-top:7px;font-variant-numeric:tabular-nums}
+.mpb h3{margin:0 0 8px;font-size:clamp(20px,1.8vw,24px);letter-spacing:-.02em}
+.mpb p,.msl p{margin:0;color:var(--mute);font-size:16px;line-height:1.6;max-width:46ch}
+.msl{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;padding:clamp(22px,2.6vw,34px) 0 clamp(22px,2.6vw,34px) clamp(20px,3vw,40px);border-left:1px solid var(--line);background:linear-gradient(90deg,rgba(242,194,48,.08),transparent 75%)}
+.msl b{display:block;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#8a6a00;margin:4px 0 8px}
+.msl p{color:var(--ink)}
+.mck{width:34px;height:34px;border-radius:50%;background:var(--y);display:grid;place-items:center}
+.mck svg{width:18px;height:18px;fill:none;stroke:#14101a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:761px){.msl b{display:none}.msl{align-items:center}}
+@media(max-width:760px){.mth{display:none}.mrow{grid-template-columns:1fr}.mpb{padding-right:0;grid-template-columns:40px minmax(0,1fr)}.msl{border-left:0;border-top:1px dashed var(--line);padding-left:0;background:none;grid-template-columns:40px minmax(0,1fr)}}
+</style>
+
 <style>
 .sx{padding-block:clamp(48px,6vw,88px)}.sx.soft{background:var(--soft)}
 .prc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);align-items:center}
@@ -334,6 +480,13 @@ nav ul a{color:inherit;text-decoration:none}
 .fin::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,12,18,.72),rgba(15,12,18,.9))}
 .fin h2 .y2{color:var(--y)}
 </style>
+
+
+<section class="wx" id="package"><div class="wrap">
+<div class="wh rvl"><span class="wk">Що в коробці</span><h2>Що ви отримуєте, <span class="m">коли підключаєтесь</span></h2><p class="wl">Програму з вашими машинами, водіями й клієнтами всередині, налаштовану під вашу фірму.</p></div>
+<div class="wpk3"><div class="wpk rvl"><span class="wn">01</span><h3>Програма</h3><ul><li><div><b>Модуль «Автотранспорт»</b><span>Рейси, машини, водії, пальне, ремонти</span></div></li><li><div><b>Дашборди CEO і логіста</b><span>З вивантаженням у Excel</span></div></li><li><div><b>Бухгалтерія UA (за бажанням)</b><span>План рахунків, ПДВ, рахунки й акти</span></div></li></ul></div><div class="wpk rvl"><span class="wn">02</span><h3>Інтеграції</h3><ul><li><div><b>GPS-трекери</b><span>Wialon, FreeTrack, Web Eye. Підключаємо разом з першими клієнтами</span></div></li><li><div><b>Lardi-Trans</b><span>Вантаж під вільну машину. Підключаємо разом з першими клієнтами</span></div></li><li><div><b>Паливні картки й банк</b><span>AMIC, OKKO, WOG, DKV одним файлом</span></div></li><li><div><b>Курс НБУ</b><span>Щодня автоматично</span></div></li></ul></div><div class="wpk rvl"><span class="wn">03</span><h3>Запуск і підтримка</h3><ul><li><div><b>Налаштування під вас</b><span>Норми, строки, права, ваші показники</span></div></li><li><div><b>Міграція даних</b><span>З ваших таблиць, без ручного вводу</span></div></li><li><div><b>Навчання команди</b><span>Онлайн, кожному про його екран</span></div></li><li><div><b>Підтримка після запуску</b><span>Супровід і навчання команди на кожному етапі</span></div></li></ul></div></div>
+<p class="wcta"><a class="btn y" href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener">Підібрати для мого автопарку →</a></p>
+</div></section>
 <section class="sx soft" id="price"><div class="wrap prc">
   <div><span class="tag">Ціна</span><h2>3 місяці. 3 перевізники. <span class="m">Безкоштовно.</span></h2>
   <p class="lead">Пілот з січня. Ми налаштовуємо програму на ваших машинах, а ви бачите результат до того, як платити.</p>
@@ -342,7 +495,7 @@ nav ul a{color:inherit;text-decoration:none}
   <ul><li>До 15 машин</li><li>Впровадження й навчання за 0 ₴ замість 45 000 ₴</li><li>Від вас лише відгук</li></ul>
   <a class="btn y" href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 4.1 2.9 11.3c-1.3.5-1.2 1.3-.2 1.6l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.5-1.6zM9.6 14.6l-.4 4 -1.5-4.9 10.6-6.7-8.7 7.6z"/></svg>Зайняти місце в пілоті</a>
   <div class="in">Налаштування, міграція даних і навчання команди включено</div></div>
-</div></section>
+</div></section><section class="wx" style="padding-block:clamp(36px,4vw,56px)"><div class="wrap"><span class="wk">Детальніше</span><div class="nx"><a href="mozhlyvosti.html">Можливості системи →</a><a href="pytannia.html">Безпека даних і питання →</a></div></div></section>
 
 <style>
 #safe.ed{background:#fff;color:var(--ink)}#safe.ed h2{color:var(--ink)}#safe.ed .m{color:#b3aab9}
@@ -370,15 +523,10 @@ nav ul a{color:inherit;text-decoration:none}
 @media(max-width:860px){.eg{grid-template-columns:1fr}.es{position:static}.er{grid-template-columns:44px 1fr}.eq summary{grid-template-columns:44px 1fr 36px}.ep{width:36px;height:36px}.ea p{padding:0 0 22px 44px}}
 @media (prefers-reduced-motion:reduce){.rvl{opacity:1;transform:none;transition:none}.ea{transition:none}}
 </style>
-<section class="ed" id="safe"><div class="wrap eg">
-  <div class="es"><span class="ek">Безпека даних</span><h2>Ваші дані<br><span class="m">під контролем</span></h2><p class="el">Надійно, конфіденційно і без зайвих витрат. Шість речей, які ми гарантуємо кожному перевізнику.</p></div>
-  <div><div class="er rvl" style="--d:0ms"><span class="en">01</span><div><h3>Окремий сервер</h3><p>Кожен перевізник працює на власному сервері, ізольованому від інших клієнтів. Оновлення та резервне копіювання ми беремо на себе. Додаткове обладнання не потрібне.</p></div></div><div class="er rvl" style="--d:70ms"><span class="en">02</span><div><h3>Кожен бачить лише своє</h3><p>Логіст бачить ставку свого рейсу, але не прибуток і маржу. Водій бачить лише свій рейс за персональним посиланням.</p></div></div><div class="er rvl" style="--d:140ms"><span class="en">03</span><div><h3>Дані належать вам</h3><p>Вивантаження в Excel у будь-який момент. При завершенні співпраці передаємо повну копію бази та всіх файлів, CMR, чеків і документів.</p></div></div><div class="er rvl" style="--d:210ms"><span class="en">04</span><div><h3>Конфіденційність у договорі</h3><p>Права доступу й умови використання даних фіксуються в договорі. Наша команда має доступ лише для технічної підтримки, а дані про ваших замовників і ставки не передаються третім особам.</p></div></div><div class="er rvl" style="--d:280ms"><span class="en">05</span><div><h3>Поетапне впровадження</h3><p>Спочатку рейси й документи, потім облік пального. Водій працює без пароля, тож дзвінків стає менше.</p></div></div><div class="er rvl" style="--d:350ms"><span class="en">06</span><div><h3>Побудовано на Odoo</h3><p>Міжнародна ERP-система, якою користуються мільйони людей у світі. Ми працюємо на безкоштовній версії Odoo Community, тож купувати ліцензію Odoo не потрібно.</p></div></div></div>
-</div></section>
 
-<section class="ed soft" id="faq"><div class="wrap eg">
-  <div class="es"><span class="ek">Питання</span><h2>Часті <span class="m">питання</span></h2><p class="el">Не знайшли відповідь? <a href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener">Напишіть нам у Telegram</a>.</p></div>
-  <div class="eqs"><details class="eq rvl" style="--d:0ms" open><summary><span class="en">01</span><span class="et">Чи треба щось встановлювати?</span><span class="ep" aria-hidden="true"></span></summary><div class="ea"><div><p>Ні. Програма працює в браузері на комп'ютері й на телефоні. Водію досить посилання в Telegram.</p></div></div></details><details class="eq rvl" style="--d:60ms"><summary><span class="en">02</span><span class="et">Що буде після трьох безкоштовних місяців?</span><span class="ep" aria-hidden="true"></span></summary><div class="ea"><div><p>Далі від 1 990 ₴ на місяць. Якщо програма вам не підійде, ви просто не продовжуєте, а свої дані забираєте.</p></div></div></details><details class="eq rvl" style="--d:120ms"><summary><span class="en">03</span><span class="et">Хто переносить наші дані?</span><span class="ep" aria-hidden="true"></span></summary><div class="ea"><div><p>Ми. Машини, водіїв, клієнтів і рейси переносимо самі, це входить у впровадження.</p></div></div></details><details class="eq rvl" style="--d:180ms"><summary><span class="en">04</span><span class="et">Чи побачить логіст прибуток фірми?</span><span class="ep" aria-hidden="true"></span></summary><div class="ea"><div><p>Ні. Логіст бачить ставку свого рейсу. Прибуток і маржу бачать лише власник і бухгалтер.</p></div></div></details><details class="eq rvl" style="--d:240ms"><summary><span class="en">05</span><span class="et">Чи допомагає програма з перевезеннями в Польщу?</span><span class="ep" aria-hidden="true"></span></summary><div class="ea"><div><p>Так. Декларація RMPD заповнюється з даних рейсу, логіст завантажує готовий файл у PUESC.</p></div></div></details><details class="eq rvl" style="--d:300ms"><summary><span class="en">06</span><span class="et">Для якого автопарку підходить пілот?</span><span class="ep" aria-hidden="true"></span></summary><div class="ea"><div><p>Для перевізників, у яких до 15 машин.</p></div></div></details></div>
-</div></section>
+
+
+
 
 <section class="fin"><video class="fv" autoplay muted loop playsinline poster="img/truck_wide.jpg" aria-hidden="true"><source src="img/truck_wide.mp4" type="video/mp4"></video><div class="wrap">
   <h2>Покажемо на <span class="y2">ваших машинах</span></h2>
@@ -391,15 +539,19 @@ nav ul a{color:inherit;text-decoration:none}
 <script>
 {
 const R=[
- {h:'CEO',q:'Зранку за кавою весь бізнес на одному екрані.',li:['Скільки вам винні й що прострочено','Прибуток кожної машини й рейсу','Які машини стоять і скільки днів'],ph:0},
- {h:'Логіст',q:'Один список справ замість Excel і месенджерів.',li:['Де й коли звільниться машина','Документи, єЧерга, RMPD до виїзду','Оригінали й відхилення пального'],ph:1},
- {h:'Водій',q:'Весь рейс в одному посиланні. Без програми і пароля.',li:['Кожна зупинка з адресою, часом і контактом','Прибув, завантажився одним натиском','Документи рейсу одним фото в офіс'],ph:2},
- {h:'Бухгалтер',q:'Дані вже в системі, лише перевірити й закрити.',li:['Рахунок клієнту прямо з рейсу','Курс НБУ, ПДВ, план рахунків','Витрати рейсу в одному місці'],ph:-1}];
-const tb=[...document.querySelectorAll('.rt')],lp=[...document.querySelectorAll('.lpi')],ph=[...document.querySelectorAll('.phi')],info=document.getElementById('rinfo'),phone=document.querySelector('.rph');let k=0,auto=true;
-function set(i){k=i;const r=R[i];tb.forEach((t,j)=>t.classList.toggle('on',j===i));lp.forEach((m,j)=>m.classList.toggle('on',j===i));ph.forEach((m,j)=>m.classList.toggle('on',j===r.ph));phone.style.opacity=r.ph<0?0:1;
- info.innerHTML=`<h3>${r.h}</h3><q>${r.q}</q><ul>${r.li.map(x=>`<li>${x}</li>`).join('')}</ul>`}
+ {h:'CEO',q:'Зранку за кавою весь бізнес на одному екрані.',li:['Скільки вам винні й що прострочено','Прибуток кожної машини й рейсу','Які машини стоять і скільки днів'],ph:0,lp:[0,4]},
+ {h:'Логіст',q:'Один список справ замість Excel і месенджерів. У кожного логіста свої рейси.',li:['Де й коли звільниться машина','Документи, єЧерга, RMPD до виїзду','Оригінали й відхилення пального'],ph:1,lp:[1]},
+ {h:'Водій',q:'Весь рейс в одному посиланні. Без програми і пароля.',li:['Кожна зупинка з адресою, часом і контактом','Прибув, завантажився одним натиском','Документи рейсу одним фото в офіс'],ph:2,lp:[2]},
+ {h:'Бухгалтер',q:'Дані вже в системі, лише перевірити й закрити.',li:['Рахунок клієнту прямо з рейсу','Курс НБУ, ПДВ, план рахунків','Витрати рейсу в одному місці'],ph:-1,lp:[3]}];
+const tb=[...document.querySelectorAll('.rt')],lp=[...document.querySelectorAll('.lpi')],ph=[...document.querySelectorAll('.phi')],info=document.getElementById('rinfo'),phone=document.querySelector('.rph');let k=0,sub=0,auto=true;
+function show(){const r=R[k];lp.forEach((m,j)=>m.classList.toggle('on',j===r.lp[sub]));info.querySelectorAll('.cs button').forEach((b,j)=>b.classList.toggle('on',j===sub))}
+function set(i){k=i;sub=0;const r=R[i];tb.forEach((t,j)=>t.classList.toggle('on',j===i));ph.forEach((m,j)=>m.classList.toggle('on',j===r.ph));phone.style.opacity=r.ph<0?0:1;
+ const two=r.lp.length>1?`<div class="c2k"><span class="c2n">2 кліки</span><span>Меню «Дашборди», далі «CEO: сьогодні» або «CEO: місяць». Весь бізнес на одному екрані.</span></div><div class="cs"><button type="button">CEO: сьогодні</button><button type="button">CEO: місяць</button></div>`:'';
+ info.innerHTML=`<h3>${r.h}</h3><q>${r.q}</q>${two}<ul>${r.li.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ info.querySelectorAll('.cs button').forEach((b,j)=>b.addEventListener('click',()=>{auto=false;sub=j;show()}));show()}
 tb.forEach(t=>t.addEventListener('click',()=>{auto=false;set(+t.dataset.k)}));set(0);
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(auto)set((k+1)%4)},3000);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(!auto)return;if(R[k].lp.length>sub+1){sub++;show()}else set((k+1)%4)},3200);
+
 }
 </script>
 <script>
@@ -409,27 +561,44 @@ const P=(x,y,z)=>[540+(x-y)*UX,520+(x+y)*UY-z*22];
 const $=id=>document.getElementById(id);
 const svg=$('rsvg'),tr=$('tr'),ctr=$('ctr'),scene=$('scene'),mast=$('mast'),boom=$('boom'),cable=$('cable'),spr=$('spr'),cshE=$('cshE'),cs=$('cshadow');
 const st=[...document.querySelectorAll('.st')];
+const mast2=$('mast2'),boom2=$('boom2'),cable2=$('cable2'),spr2=$('spr2'),bg1=$('bdg1'),bg2=$('bdg2');
+{const pts=a=>a.map(q=>q.join(',')).join(' ');const box=(x0,x1,y0,y1,h,c)=>{const A=P(x0,y1,0),B=P(x1,y1,0),Cc=P(x1,y0,0),D=P(x0,y0,0),A2=P(x0,y1,h),B2=P(x1,y1,h),C2=P(x1,y0,h),D2=P(x0,y0,h);
+ return `<polygon points="${pts([A,B,B2,A2])}" fill="${c[0]}"/><polygon points="${pts([B,Cc,C2,B2])}" fill="${c[1]}"/><polygon points="${pts([A2,B2,C2,D2])}" fill="${c[2]}"/>`};
+ const X2w=50-17.6;let h=box(X2w+1,X2w+17,-34,-24,4.2,['#e2dde8','#d0c9d8','#f4f2f7']);
+ const d0=P(X2w+5,-24,0),d1=P(X2w+12,-24,0),d2=P(X2w+12,-24,3),d3=P(X2w+5,-24,3);h+=`<polygon points="${pts([d0,d1,d2,d3])}" fill="#2b3544"/>`;
+ const sg=P(X2w+14,-24,3.4);h+=`<text x="${sg[0]-8}" y="${sg[1]+4}" font-size="15" font-weight="800" fill="#6b4961" transform="rotate(30 ${sg[0]} ${sg[1]})">СКЛАД</text>`;
+ }
 const L=17.6,X0=-23.6,X1=21.2-L,X2=50-L,GX=152.4,GY=-59.4,LIFT=130;
 const cl=(v,a,b)=>Math.max(a,Math.min(b,v)),e=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2,lerp=(a,b,t)=>a+(b-a)*t;
-const T=18;let t0=null,cam=null,last=-1,vis=false;
-new IntersectionObserver(es=>{for(const x of es){if(x.isIntersecting&&!vis){vis=true;t0=performance.now();cam=null}else if(!x.isIntersecting&&vis){vis=false}}},{threshold:.35}).observe(document.getElementById('road'));
+const T=24;let t0=null,cam=null,last=-1,vis=false;
+const au=new Audio('img/road_voice.mp3?v=2');au.preload='none';const rb=$('rsnd'),rl=rb.querySelector('span');
+const KA=[[0,0],[5.6,8],[9.6,13],[11.8,15.6],[13.4,19.4],[14.0,20.4],[17.0,24]];
+const mapA=a=>{for(let i=1;i<KA.length;i++){if(a<=KA[i][0]){const[a0,s0]=KA[i-1],[a1,s1]=KA[i];return s0+(s1-s0)*(a-a0)/(a1-a0)}}return 23.99};
+const auOff=()=>{rb.classList.remove('on');rl.textContent='Послухати';t0=performance.now();cam=null};
+rb.addEventListener('click',()=>{if(!au.paused){au.pause();auOff();return}au.currentTime=0;cam=null;const p=au.play();rb.classList.add('on');rl.textContent='Стоп';if(p&&p.catch)p.catch(auOff)});
+au.addEventListener('ended',auOff);
+new IntersectionObserver(es=>{for(const x of es){if(x.isIntersecting&&!vis){vis=true;if(au.paused){t0=performance.now();cam=null}}else if(!x.isIntersecting&&vis){vis=false;if(!au.paused){au.pause();auOff()}}}},{threshold:.35}).observe(document.getElementById('road'));
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function frame(now){
-  let t=reduce?4.6:(t0===null?0:((now-t0)/1000*1.8)%T);
+  let t=!au.paused?mapA(au.currentTime):reduce?4.6:(t0===null?0:((now-t0)/1000*1.8)%T);
   // container offset relative to loaded spot
   let ox=GX,oy=GY;
   if(t<1){}
   else if(t<2.2){oy=GY-LIFT*e((t-1)/1.2)}
   else if(t<3.4){const k=e((t-2.2)/1.2);ox=lerp(GX,0,k);oy=GY-LIFT}
   else if(t<4.2){ox=0;oy=lerp(GY-LIFT,0,e((t-3.4)/.8))}
-  else{ox=0;oy=0}
+  else if(t<15.6){ox=0;oy=0}
+  else if(t<16.8){ox=0;oy=-70*e((t-15.6)/1.2)}
+  else if(t<18){ox=lerp(0,GX,e((t-16.8)/1.2));oy=-70}
+  else if(t<18.8){ox=GX;oy=lerp(-70,GY,e((t-18)/.8))}
+  else{ox=GX;oy=GY}
   ctr.setAttribute('transform',`translate(${ox},${oy})`);
   // truck x
   let x=X0;
   if(t>=5&&t<9)x=lerp(X0,X1,e((t-5)/4));else if(t>=9&&t<10.5)x=X1;else if(t>=10.5&&t<15)x=lerp(X1,X2,e((t-10.5)/4.5));else if(t>=15)x=X2;
   tr.setAttribute("transform",`translate(${x*UX},${x*UY})`);
   // shadow under lifted container
-  const cx0=P(X0+6.8,1.22,0);cs.style.opacity=t<4.2&&t>.9?1:0;cshE.setAttribute('cx',cx0[0]+ox);cshE.setAttribute('cy',cx0[1]+Math.max(oy,GY)*0+ (ox>1?GY*(ox/GX):0));
+  const pz=t>=15;const cx0=P((pz?X2:X0)+6.8,1.22,0);cs.style.opacity=(t<4.2&&t>.9)||(t>15.5&&t<18.8)?1:0;cshE.setAttribute('cx',cx0[0]+ox);cshE.setAttribute('cy',cx0[1]+Math.max(oy,GY)*0+ (ox>1?GY*(ox/GX):0));
   // crane (fixed at Lviv)
   const base=P(X0+6.8,-12,0),top=P(X0+6.8,-12,11);
   const ct=P(X0+6.8,1.22,3.9);let hx=ct[0]+ox,hy=ct[1]+oy;
@@ -439,6 +608,12 @@ function frame(now){
   boom.setAttribute('x1',top[0]);boom.setAttribute('y1',top[1]);boom.setAttribute('x2',bx);boom.setAttribute('y2',by);
   cable.setAttribute('x1',bx);cable.setAttribute('y1',by);cable.setAttribute('x2',hx);cable.setAttribute('y2',hookY);
   spr.setAttribute('x',hx-35);spr.setAttribute('y',hookY);
+  {const b2=P(X2+6.8,-12,0),t2=P(X2+6.8,-12,8),c2=P(X2+6.8,1.22,3.9);let hx2,hy2,up2;
+   if(t<15.6){hx2=c2[0];hy2=c2[1];up2=t<15?1:1-(t-15)/.6}else if(t<18.8){hx2=c2[0]+ox;hy2=c2[1]+oy;up2=0}else{hx2=c2[0]+GX;hy2=c2[1]+GY;up2=Math.min(1,(t-18.8)/.8)}
+   const hk=hy2-up2*60-12;mast2.setAttribute('x1',b2[0]);mast2.setAttribute('y1',b2[1]);mast2.setAttribute('x2',t2[0]);mast2.setAttribute('y2',t2[1]);
+   const bx2=lerp(t2[0],hx2,.92),by2=Math.min(t2[1],hk-50);boom2.setAttribute('x1',t2[0]);boom2.setAttribute('y1',t2[1]);boom2.setAttribute('x2',bx2);boom2.setAttribute('y2',by2);
+   cable2.setAttribute('x1',bx2);cable2.setAttribute('y1',by2);cable2.setAttribute('x2',hx2);cable2.setAttribute('y2',hk);spr2.setAttribute('x',hx2-35);spr2.setAttribute('y',hk);
+   bg1.classList.toggle('on',t>19.4);bg2.classList.toggle('on',t>20.4)}
   // border barrier at x=23
   {let a=0;if(t>=9.6&&t<10.4)a=(t-9.6)/.8;else if(t>=10.4&&t<13)a=1;else if(t>=13&&t<14)a=1-(t-13);const ang=a*Math.PI/2*0.95,Lb=9.4;
    const p0=P(23.6,-3.6,1.2),p1=P(23.6,-3.6+Math.cos(ang)*Lb,1.2+Math.sin(ang)*Lb);
@@ -447,22 +622,16 @@ function frame(now){
   const bb=svg.getBoundingClientRect(),W=innerWidth<700?760:1150,H=W*bb.height/Math.max(1,bb.width);
   let fx=x+L*.5;const tgt=P(fx,1.25,2);let tx=tgt[0],ty=tgt[1]+70;
   if(t<5){tx=lerp(tx,top[0],.25);ty=lerp(ty,top[1]+120,.3)}
+  if(t>15){const q=P(X2+7.5,-2.7,3);tx=lerp(tx,q[0],.5);ty=lerp(ty,q[1]-120,.5)}
   if(!cam)cam=[tx,ty];cam[0]+=(tx-cam[0])*.08;cam[1]+=(ty-cam[1])*.08;
   svg.setAttribute('viewBox',`${cam[0]-W/2} ${cam[1]-H/2} ${W} ${H}`);
-  scene.style.opacity=t>17.4?Math.max(0,(18-t)/.6):t<.4?t/.4:1;
+  scene.style.opacity=t>23.4?Math.max(0,(24-t)/.6):t<.4?t/.4:1;
   const i=t<8?0:t<13?1:2;if(i!==last){last=i;st.forEach((s,k)=>s.classList.toggle('on',k===i))}
   requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
 }
 </script>
-<script>
-{
-const tabs=[...document.querySelectorAll('.t2')],imgs=[...document.querySelectorAll('.scr2 img')];let k=0,auto=true;
-function set(i,p){k=i;tabs.forEach((t,j)=>t.classList.toggle('on',j===i));imgs.forEach((m,j)=>m.classList.toggle('on',j===i));if(p){tabs[i].classList.remove('pulse');void tabs[i].offsetWidth;tabs[i].classList.add('pulse')}}
-tabs.forEach(t=>t.addEventListener('click',()=>{auto=false;set(+t.dataset.k,true)}));
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(auto)set(1-k,true)},3000);
-}
-</script>
+
 
 <script>
 (function(){
@@ -472,5 +641,32 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(a
  ds.forEach(function(d){d.querySelector('summary').addEventListener('click',function(ev){ev.preventDefault();var was=d.open;ds.forEach(function(x){x.open=false});if(!was)d.open=true})});
 })();
 </script>
-</body>
+<script>
+(function(){
+ var box=document.querySelector('.rv2');if(!box)return;
+ var v=box.querySelector('video'),its=[].slice.call(document.querySelectorAll('.ri')),cur=0,seen=false;
+ var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function play(){var p=v.play();if(p&&p.catch)p.catch(function(){})}
+ function bar(i,w){var b=its[i].querySelector('.rcb i');if(b)b.style.width=w+'%'}
+ function pick(i,restart){its.forEach(function(x,j){x.classList.toggle('act',j===i);bar(j,0)});cur=i;var k=its[i].dataset.k;
+  if(v.getAttribute('src')!=='img/reels/'+k+'.mp4'){v.src='img/reels/'+k+'.mp4';v.poster='img/reels/'+k+'.jpg'}
+  if(restart)v.currentTime=0;if(seen||!v.muted)play()}
+ its.forEach(function(x,i){x.addEventListener('click',function(){pick(i,true)})});
+ v.addEventListener('timeupdate',function(){if(v.duration)bar(cur,v.currentTime/v.duration*100)});
+ v.addEventListener('ended',function(){pick((cur+1)%its.length,true)});
+ var hw=document.getElementById('hwatch');if(hw)hw.addEventListener('click',function(ev){ev.preventDefault();document.getElementById('reels').scrollIntoView({behavior:'smooth',block:'start'});pick(0,true);box.classList.add('on');v.muted=false;v.currentTime=0;play()});
+ box.addEventListener('click',function(){var on=!box.classList.contains('on');box.classList.toggle('on',on);v.muted=!on;if(on){v.currentTime=0;play()}});
+ if('IntersectionObserver' in window&&!red){new IntersectionObserver(function(es){es.forEach(function(e){seen=e.isIntersecting;if(seen)play();else v.pause()})},{threshold:.5}).observe(box)}
+})();
+</script>
+<script>
+(function(){var b=document.querySelector('.bgr'),ul=document.querySelector('nav.vA ul');if(!b||!ul)return;
+var m=document.createElement('div');m.className='mnu';m.setAttribute('role','dialog');m.setAttribute('aria-label','Меню');
+m.innerHTML='<div class="mt"><span>Автоперевізник <b>UA</b></span><button class="mx" type="button" aria-label="Закрити меню">✕</button></div>'+ul.outerHTML.replace("<ul>","<ul><li><a href=\"index.html\">Головна</a></li>")+'<div class="mf"><a class="md" href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener">Замовити демо</a><a class="tgl" href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener">Telegram · @avtopereviznyk_ua</a><small>3 місяці безкоштовно для перших трьох перевізників</small></div>';
+document.body.appendChild(m);
+function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);document.body.classList.toggle('nolock',o)}
+b.addEventListener('click',function(){set(true)});m.querySelector('.mx').addEventListener('click',function(){set(false)});
+m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
+</script></body>
 </html>
