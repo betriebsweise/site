@@ -678,9 +678,23 @@ requestAnimationFrame(frame);
 var m=document.createElement('div');m.className='mnu';m.setAttribute('role','dialog');m.setAttribute('aria-label','Меню');
 m.innerHTML='<div class="mt"><span>Автоперевізник <b>UA</b></span><button class="mx" type="button" aria-label="Закрити меню">✕</button></div>'+ul.outerHTML.replace("<ul>","<ul><li><a href=\"index.html\">Головна</a></li>")+'<div class="mf"><a class="md" href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener">Замовити демо</a><a class="tgl" href="https://t.me/avtopereviznyk_ua" target="_blank" rel="noopener">Telegram · @avtopereviznyk_ua</a><small>3 місяці безкоштовно для перших трьох перевізників</small></div>';
 document.body.appendChild(m);
-function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);document.body.classList.toggle('nolock',o)}
-b.addEventListener('click',function(){set(true)});m.querySelector('.mx').addEventListener('click',function(){set(false)});
-m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
+m.setAttribute('aria-modal','true');m.id='mnu';b.setAttribute('aria-controls','mnu');b.setAttribute('aria-expanded','false');
+var x=m.querySelector('.mx');
+/* закрите меню — поза табуляцією й для читачів екрана (inert + visibility після згасання) */
+function hide(){m.inert=true;m.setAttribute('aria-hidden','true');m.style.visibility='hidden'}
+function show(){m.inert=false;m.removeAttribute('aria-hidden');m.style.visibility='visible'}
+var ht;hide();
+function set(o,back){if(o===m.classList.contains('open'))return;clearTimeout(ht);
+ if(o){show();m.classList.add('open');b.setAttribute('aria-expanded','true');document.body.classList.add('nolock');x.focus({preventScroll:true})}
+ else{m.classList.remove('open');b.setAttribute('aria-expanded','false');document.body.classList.remove('nolock');m.inert=true;m.setAttribute('aria-hidden','true');ht=setTimeout(function(){if(!m.classList.contains('open'))m.style.visibility='hidden'},320);if(back!==false)b.focus({preventScroll:true})}}
+b.addEventListener('click',function(){set(true)});x.addEventListener('click',function(){set(false)});
+m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false,false)})});
+document.addEventListener('keydown',function(e){if(!m.classList.contains('open'))return;
+ if(e.key==='Escape'){e.preventDefault();set(false);return}
+ if(e.key!=='Tab')return;
+ var f=[].filter.call(m.querySelectorAll('a[href],button:not([disabled])'),function(el){return el.offsetParent!==null});if(!f.length)return;
+ var i=f.indexOf(document.activeElement);
+ if(e.shiftKey){if(i<=0){e.preventDefault();f[f.length-1].focus()}}
+ else{if(i===-1||i===f.length-1){e.preventDefault();f[0].focus()}}});})();
 </script></body>
 </html>
